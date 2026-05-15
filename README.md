@@ -107,7 +107,7 @@ Zomato-Sales-Analytics-Dashboard
 ## Author
 
 Ritik Uniyal  
-Data Analyst |
+Data Analyst
 
 ---
 
